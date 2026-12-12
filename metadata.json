@@ -1,0 +1,6 @@
+{
+  "name": "Prof. Ananya Deshmukh — Academic Portfolio",
+  "description": "An editorial single-page academic portfolio showcasing research, selected publications, teaching philosophy, student resources, and scholarly dispatches.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
