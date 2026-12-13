@@ -66,17 +66,21 @@ export default function Footer() {
             </nav>
           </div>
 
-          {/* Developer Credits & Back to Top */}
+          {/* Institutional Credit & Back to Top */}
           <div className="md:col-span-3 flex flex-col justify-between gap-6">
             <div className="space-y-3">
               <p className="font-mono text-[11px] tracking-wider text-[#78716C] dark:text-[#8A8278]">
-                Crafted &amp; Engineered By
+                Institutional Credit
               </p>
-              <ul className="space-y-1.5 text-sm font-medium text-[#1C1917] dark:text-[#F5F2EB]">
-                <li>Parth Shahare</li>
-                <li>Sonakshi Nazarkar</li>
-                <li>Parineeta Meshram</li>
-              </ul>
+              <a
+                href="https://www.dypcoei.edu.in/incubation-centre/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-start gap-1.5 text-sm font-medium text-[#1C1917] dark:text-[#F5F2EB] hover:text-[#6E1E2B] dark:hover:text-[#D4AF6A] transition-colors"
+              >
+                <span>Designed by Incubation Center, DYPCOEI</span>
+                <ArrowUpRight className="w-3.5 h-3.5 shrink-0 mt-1" />
+              </a>
             </div>
 
             <div>
@@ -97,9 +101,14 @@ export default function Footer() {
           <p>
             © {new Date().getFullYear()} {PROFESSOR_PROFILE.name} · Academic Portfolio Demonstration
           </p>
-          <p>
-            Built by Parth Shahare, Sonakshi Nazarkar &amp; Parineeta Meshram
-          </p>
+          <a
+            href="https://www.dypcoei.edu.in/incubation-centre/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[#6E1E2B] dark:hover:text-[#D4AF6A] transition-colors"
+          >
+            Designed by Incubation Center, DYPCOEI
+          </a>
         </div>
       </div>
     </footer>
